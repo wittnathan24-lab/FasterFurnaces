@@ -1,0 +1,6 @@
+name: FasterFurnaces
+main: fr.nathan.fasterFurnaces.FasterFurnaces
+version: 1.0.0
+api-version: '1.21'
+description: Divise par 4 le temps de cuisson de tous les types de fours. Valeur configurable
+author: auraruisseau
