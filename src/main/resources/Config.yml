@@ -1,8 +1,0 @@
-# Facteur de réduction du temps de cuisson.
-# Le temps final de cuisson est calculé comme: round(temps_par_defaut / cooktime_divisor)
-# Exemples:
-#  - 2.0 => deux fois plus rapide que vanilla
-#  - 4.0 => quatre fois plus rapide (valeur par défaut)
-#  - 1.0 => vitesse vanilla (pas de changement)
-# Doit être strictement supérieur à 0.
-cooktime_divisor: 4.0
